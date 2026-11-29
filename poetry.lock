@@ -1796,14 +1796,14 @@ jeepney = ">=0.6"
 
 [[package]]
 name = "semver"
-version = "3.1.2"
+version = "3.1.3"
 description = "Python helper for Semantic Versioning (https://semver.org)"
 optional = false
 python-versions = ">=3.10"
 groups = ["dev"]
 files = [
-    {file = "semver-3.1.2-py3-none-any.whl", hash = "sha256:45d107c3fa880910441dfab9d555046cba2829a25feeadfe4a1566439635c510"},
-    {file = "semver-3.1.2.tar.gz", hash = "sha256:bea193552413194252d33ff26ce0962b76669bd1c6fb17e8e203ac37f072feaf"},
+    {file = "semver-3.1.3-py3-none-any.whl", hash = "sha256:3d0612c1d1e7fd52371329f466b0de4a84ffb57fc082b546b9d90657ce77b835"},
+    {file = "semver-3.1.3.tar.gz", hash = "sha256:87c113ec65f76e40fa471cce41041382cecf8516240d97e0d8b29d866a0557d1"},
 ]
 
 [package.extras]
@@ -2157,4 +2157,4 @@ cffi = ["cffi (>=1.17) ; python_version >= \"3.13\" and platform_python_implemen
 [metadata]
 lock-version = "2.1"
 python-versions = "~3.14"
-content-hash = "cac9caf67c19903a920f7ace1510e6ab0cbbf4ddad8140668bb73287094073e4"
+content-hash = "d2568d7a96c4051baeee85cdd3602fc6e1309e4d532220b43d5ffdf4739e4b00"
