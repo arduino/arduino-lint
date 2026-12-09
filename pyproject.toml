@@ -15,7 +15,7 @@ optional = true
 poetry = "2.5.2"
 
 [tool.poetry.group.dev.dependencies]
-black = "^26.10"
+black = "^26.12"
 codespell = "^2.4.3"
 flake8 = "^7.5.0"
 gitpython = "^3.2.1"
