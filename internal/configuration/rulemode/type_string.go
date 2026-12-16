@@ -23,9 +23,9 @@ const _Type_name = "strictspecificationpermissivesubmitupdateARDUINO_LINT_LIBRAR
 var _Type_index = [...]uint8{0, 6, 19, 29, 35, 41, 78, 99, 106}
 
 func (i Type) String() string {
-	idx := int(i) - 0
-	if i < 0 || idx >= len(_Type_index)-1 {
+	if i < 0 || i > 7 {
 		return "Type(" + strconv.FormatInt(int64(i), 10) + ")"
 	}
+	idx := int64(i) - 0
 	return _Type_name[_Type_index[idx]:_Type_index[idx+1]]
 }
