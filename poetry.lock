@@ -695,14 +695,14 @@ files = [
 
 [[package]]
 name = "invoke"
-version = "3.0.3"
+version = "3.0.4"
 description = "Pythonic task execution"
 optional = false
 python-versions = ">=3.9"
 groups = ["dev"]
 files = [
-    {file = "invoke-3.0.3-py3-none-any.whl", hash = "sha256:f11327165e5cbb89b2ad1d88d3292b5113332c43b8553b494da435d6ec6f5053"},
-    {file = "invoke-3.0.3.tar.gz", hash = "sha256:437b6a622223824380bfb4e64f612711a6b648c795f565efc8625af66fb57f0c"},
+    {file = "invoke-3.0.4-py3-none-any.whl", hash = "sha256:cc0ccc3e4a49f14532a0ae27a37ce0fbfdf0589e6e4124c525b154e7fbd4b6ce"},
+    {file = "invoke-3.0.4.tar.gz", hash = "sha256:069f7a26d84a1a269979158ed8af142bb57b2ac506e4c07ca9ee6b63bac40206"},
 ]
 
 [[package]]
@@ -2157,4 +2157,4 @@ cffi = ["cffi (>=1.17) ; python_version >= \"3.13\" and platform_python_implemen
 [metadata]
 lock-version = "2.1"
 python-versions = "~3.14"
-content-hash = "d97225146e7d1261b3288e97fbe8e05fd54e4a42ee2be1bed8bedc80bca9fd67"
+content-hash = "5341d0b0805c307b14a57e9f9241aa82481ab009b3390bd7cffc9570072270eb"
